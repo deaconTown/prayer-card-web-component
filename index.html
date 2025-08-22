@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Component Card</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #f0f0f0;
+      margin: 0;
+    }
+  </style>
+</head>
+
+<body>
+
+  <prayer-card>
+    <h2 slot="card-title">My Toggle Card</h2>
+    <p slot="card-content">This is the text that can be hidden or shown. It's a great example of using web components
+      for a simple, reusable UI element.</p>
+  </prayer-card>
+
+  <script src="prayer-card.js"></script>
+
+</body>
+
+</html>
